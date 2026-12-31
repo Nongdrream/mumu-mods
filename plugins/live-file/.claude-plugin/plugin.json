@@ -1,0 +1,1 @@
+{ "name": "live-file", "version": "0.1.0", "description": "Pane on the right showing the file Claude is reading, writing or editing, live as it types", "types": "./types/index.d.ts" }

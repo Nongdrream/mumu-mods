@@ -1,0 +1,11 @@
+{
+  "name": "mumu-mods",
+  "owner": { "name": "Dream" },
+  "metadata": { "description": "Dream's Claude Code mods: two changed forks and two more" },
+  "plugins": [
+    { "name": "prismantis", "source": "./plugins/prismantis" },
+    { "name": "show-your-work", "source": "./plugins/show-your-work" },
+    { "name": "deck-under", "source": "./plugins/deck-under" },
+    { "name": "live-file", "source": "./plugins/live-file" }
+  ]
+}
